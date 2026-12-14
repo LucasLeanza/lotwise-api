@@ -8,7 +8,7 @@ if (!databaseUrl) {
   throw new Error("DATABASE_URL is not set");
 }
 
-const pool = new Pool({
+export const pool = new Pool({
   connectionString: databaseUrl,
   connectionTimeoutMillis: 5000,
 });
