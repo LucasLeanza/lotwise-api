@@ -17,4 +17,4 @@ pool.on("error", (error) => {
   console.error("Unexpected database error: ", error.message);
 });
 
-export const db = drizzle({ client: pool});
+export const db = drizzle({ client: pool, casing: "snake_case" });
